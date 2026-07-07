@@ -1,0 +1,8 @@
+{
+  "name": "Mi Presupuesto Mensual",
+  "description": "Dashboard financiero para el control de gastos personales y presupuesto disponible en Pesos Colombianos (COP).",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
